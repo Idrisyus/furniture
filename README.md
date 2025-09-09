@@ -3,7 +3,7 @@
 A data analytics project that provides an **interactive overview of furniture sales performance** across the USA.  
 The dashboard highlights **sales, profit, shipping efficiency, and regional distribution** to support data-driven decision-making.  
 
-
+https://github.com/Idrisyus/furniture/blob/main/furniture.jpg
 
 ---
 
